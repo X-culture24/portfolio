@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lawrence Imani - Portfolio</title>
+    
+    <!-- Spotify Circular Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS (Animate On Scroll) Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span>Lawrence Imani</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portfolio" class="nav-link">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials" class="nav-link">Testimonials</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="floating-bubbles">
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-left" data-aos="fade-right" data-aos-duration="1000">
+                <div class="hero-image">
+                    <img src="images/profile-hero.jpg" alt="Lawrence Imani" class="profile-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="image-placeholder hero-placeholder" style="display: none;">
+                        <i class="fas fa-user"></i>
+                        <p>Add Your Photo Here</p>
+                        <span>Save as: profile-hero.jpg</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-right" data-aos="fade-left" data-aos-duration="1000">
+                <h1 class="hero-title">Lawrence Imani</h1>
+                <p class="hero-subtitle">Software Engineer</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="cta-button primary">
+                        <span>Reach out</span>
+                    </a>
+                    <a href="assets/lawrence-imani-cv.pdf" class="cta-button secondary" download="Lawrence_Imani_CV.pdf">
+                        <i class="fas fa-download"></i>
+                        <span>Download CV</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right" data-aos-delay="200">
+                    <p>I am a dedicated software engineer with a passion for creating innovative solutions and building exceptional digital experiences. My expertise spans across various technologies and frameworks, allowing me to tackle complex challenges and deliver high-quality results.</p>
+                    <p>With a strong foundation in both frontend and backend development, I enjoy working on projects that make a meaningful impact. I'm always eager to learn new technologies and collaborate with talented teams to bring ideas to life.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="3">0</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="25">0</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="15">0</span>
+                            <span class="stat-label">Technologies</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image" data-aos="fade-left" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=500&h=600&fit=crop" alt="Lawrence working">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Experience & Education</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-date">2024</div>
+                    <div class="timeline-content">
+                        <h3>Senior Software Engineer</h3>
+                        <h4>Tech Solutions Inc.</h4>
+                        <p>Leading development of scalable web applications and mentoring junior developers. Implementing modern technologies and best practices to deliver high-quality solutions.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="timeline-date">2022</div>
+                    <div class="timeline-content">
+                        <h3>Software Engineer</h3>
+                        <h4>Digital Innovations Ltd.</h4>
+                        <p>Developed and maintained web applications using React, Node.js, and various databases. Collaborated with cross-functional teams to deliver projects on time and within budget.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="600">
+                    <div class="timeline-date">2021</div>
+                    <div class="timeline-content">
+                        <h3>Bachelor of Computer Science</h3>
+                        <h4>University of Technology</h4>
+                        <p>Graduated with honors, specializing in software engineering and web development. Active in coding competitions and tech communities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Skills & Proficiencies</h2>
+            </div>
+            <div class="skills-content">
+                <div class="skills-category" data-aos="fade-right" data-aos-delay="200">
+                    <h3>Technical Skills</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>JavaScript, TypeScript, React</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Node.js, Express, MongoDB</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Python, Django, PostgreSQL</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>AWS, Docker, Git</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-category" data-aos="fade-left" data-aos-delay="400">
+                    <h3>Languages</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>English (Native)</span>
+                            <span>100%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="100"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Swahili (Fluent)</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="95"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>French (Intermediate)</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="70"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">My Projects</h2>
+            </div>
+            
+            <!-- Completed Projects -->
+            <div class="projects-category" data-aos="fade-up" data-aos-delay="200">
+                <h3 class="category-title">Completed Projects</h3>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item completed" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="portfolio-image">
+                            <img src="images/valleycare.jpg" alt="ValleyCare Website" onerror="this.src='https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=400&h=300&fit=crop'">
+                            <div class="project-status">
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <h3>ValleyCare Website</h3>
+                                <p>Healthcare platform with appointment booking, patient management, and telemedicine features built with HTML, CSS, and JavaScript</p>
+                                <div class="tech-stack">
+                                    <span class="tech-tag">HTML</span>
+                                    <span class="tech-tag">CSS</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                </div>
+                                <div class="portfolio-links">
+                                    <a href="https://valleycare.ac.ke/" class="portfolio-link" title="Live Demo" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                                    <a href="https://valleycare.ac.ke/" class="portfolio-link preview-btn" title="Preview" data-url="https://valleycare.ac.ke/"><i class="fas fa-eye"></i></a>
+                                    <a href="#" class="portfolio-link" title="GitHub"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item completed" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="portfolio-image">
+                            <img src="images/ngeli-foods.jpg" alt="Ngeli Foods Website" onerror="this.src='https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=400&h=300&fit=crop'">
+                            <div class="project-status">
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <h3>Ngeli Foods Website</h3>
+                                <p>Premium honey e-commerce platform with M-Pesa integration, inventory management, and real-time order tracking for authentic Kenyan honey products</p>
+                                <div class="tech-stack">
+                                    <span class="tech-tag">TypeScript</span>
+                                    <span class="tech-tag">MongoDB</span>
+                                    <span class="tech-tag">M-Pesa API</span>
+                                </div>
+                                <div class="portfolio-links">
+                                    <a href="https://ngeli-foods.vercel.app/" class="portfolio-link" title="Live Demo" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                                    <a href="https://ngeli-foods.vercel.app/" class="portfolio-link preview-btn" title="Preview" data-url="https://ngeli-foods.vercel.app/"><i class="fas fa-eye"></i></a>
+                                    <a href="#" class="portfolio-link" title="GitHub"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item completed" data-aos="zoom-in" data-aos-delay="500">
+                        <div class="portfolio-image">
+                            <img src="images/shop-with-me.jpg" alt="Shop With Me" onerror="this.src='https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=400&h=300&fit=crop'">
+                            <div class="project-status">
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <h3>Shop With Me</h3>
+                                <p>E-commerce platform with real-time shopping cart, user authentication, product management, and secure payment processing</p>
+                                <div class="tech-stack">
+                                    <span class="tech-tag">Go</span>
+                                    <span class="tech-tag">TypeScript</span>
+                                    <span class="tech-tag">PostgreSQL</span>
+                                </div>
+                                <div class="portfolio-links">
+                                    <a href="https://shop-with-me-eta.vercel.app/" class="portfolio-link" title="Live Demo" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+                                    <a href="https://shop-with-me-eta.vercel.app/" class="portfolio-link preview-btn" title="Preview" data-url="https://shop-with-me-eta.vercel.app/"><i class="fas fa-eye"></i></a>
+                                    <a href="#" class="portfolio-link" title="GitHub"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Ongoing Projects -->
+            <div class="projects-category" data-aos="fade-up" data-aos-delay="600">
+                <h3 class="category-title">Ongoing Projects</h3>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item ongoing" data-aos="zoom-in" data-aos-delay="700">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=300&fit=crop" alt="RevPayConnect Mobile App">
+                            <div class="project-status">
+                                <span class="status-badge ongoing">In Progress</span>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <h3>RevPayConnect Mobile App</h3>
+                                <p>Cross-platform mobile payment solution with multi-currency support, transaction history, and secure payment processing</p>
+                                <div class="tech-stack">
+                                    <span class="tech-tag">React Native</span>
+                                    <span class="tech-tag">Firebase</span>
+                                    <span class="tech-tag">Payment APIs</span>
+                                </div>
+                                <div class="portfolio-links">
+                                    <a href="#" class="portfolio-link" title="Preview"><i class="fas fa-eye"></i></a>
+                                    <a href="#" class="portfolio-link" title="GitHub"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">What People Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-content">
+                        <div class="testimonial-text">
+                            <p>"Lawrence is an exceptional developer who consistently delivers high-quality work. His attention to detail and problem-solving skills are outstanding."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=60&h=60&fit=crop&crop=face" alt="Sarah Johnson">
+                            <div class="author-info">
+                                <h4>Sarah Johnson</h4>
+                                <span>Project Manager</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="testimonial-content">
+                        <div class="testimonial-text">
+                            <p>"Working with Lawrence was a pleasure. He brought innovative solutions to complex problems and delivered everything on time."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=60&h=60&fit=crop&crop=face" alt="Michael Chen">
+                            <div class="author-info">
+                                <h4>Michael Chen</h4>
+                                <span>Tech Lead</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <div class="contact-left" data-aos="fade-right" data-aos-delay="200">
+                <div class="contact-image">
+                    <img src="images/profile-contact.jpg" alt="Lawrence Imani" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="image-placeholder contact-placeholder" style="display: none;">
+                        <i class="fas fa-user"></i>
+                        <p>Add Your Photo Here</p>
+                        <span>Save as: profile-contact.jpg</span>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-right" data-aos="fade-left" data-aos-delay="400">
+                <h2 class="contact-title">Reach out</h2>
+                <h3 class="contact-name">Lawrence Imani</h3>
+                <p class="contact-email">lawrence.imani@email.com</p>
+                <div class="contact-social">
+                    <h4>CONNECT WITH ME</h4>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/lawrence-imani-719532346" class="social-link" target="_blank">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link" target="_blank">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" target="_blank">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Lawrence Imani. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Preview Modal -->
+    <div id="preview-modal" class="preview-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Website Preview</h3>
+                <button class="close-modal" id="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <iframe id="preview-iframe" src="" frameborder="0"></iframe>
+            </div>
+            <div class="modal-footer">
+                <a id="open-full" href="#" target="_blank" class="open-full-btn">
+                    <i class="fas fa-external-link-alt"></i> Open Full Site
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
